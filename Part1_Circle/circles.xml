@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCircle xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Circle>
+    <FillColor>Червоний</FillColor>
+    <OutlineColor>Чорний</OutlineColor>
+    <Radius>10.5</Radius>
+  </Circle>
+  <Circle>
+    <FillColor>Синій</FillColor>
+    <OutlineColor>Жовтий</OutlineColor>
+    <Radius>5</Radius>
+  </Circle>
+  <Circle>
+    <FillColor>Зелений</FillColor>
+    <OutlineColor>Чорний</OutlineColor>
+    <Radius>8.2</Radius>
+  </Circle>
+  <Circle>
+    <FillColor>Білий</FillColor>
+    <OutlineColor>Сірий</OutlineColor>
+    <Radius>1.5</Radius>
+  </Circle>
+  <Circle>
+    <FillColor>Фіолетовий</FillColor>
+    <OutlineColor>Білий</OutlineColor>
+    <Radius>7</Radius>
+  </Circle>
+  <Circle>
+    <FillColor>Оранжевий</FillColor>
+    <OutlineColor>Чорний</OutlineColor>
+    <Radius>3.3</Radius>
+  </Circle>
+</ArrayOfCircle>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Part1_Circle/1.0.0": {
+        "runtime": {
+          "Part1_Circle.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Part1_Circle/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\Part1_Circle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\Part1_Circle.AssemblyInfoInputs.cache
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\Part1_Circle.AssemblyInfo.cs
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\Part1_Circle.csproj.CoreCompileInputs.cache
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\bin\Debug\net9.0\Part1_Circle.exe
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\bin\Debug\net9.0\Part1_Circle.deps.json
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\bin\Debug\net9.0\Part1_Circle.runtimeconfig.json
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\bin\Debug\net9.0\Part1_Circle.dll
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\bin\Debug\net9.0\Part1_Circle.pdb
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\Part1_Circle.dll
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\refint\Part1_Circle.dll
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\Part1_Circle.pdb
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\Part1_Circle.genruntimeconfig.cache
+C:\Users\Slava\Desktop\Laba3\Part1_Circle\obj\Debug\net9.0\ref\Part1_Circle.dll

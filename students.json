@@ -1,0 +1,18 @@
+[
+  {
+    "LastName": "Popov",
+    "FirstName": "Oleg",
+    "Course": 2,
+    "StudentId": "123888",
+    "HasServedInArmy": true,
+    "MilitaryId": "8888888"
+  },
+  {
+    "LastName": "Fedorov",
+    "FirstName": "Vadim",
+    "Course": 5,
+    "StudentId": "89894839",
+    "HasServedInArmy": true,
+    "MilitaryId": "8983928"
+  }
+]
